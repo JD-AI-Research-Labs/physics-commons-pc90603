@@ -1,0 +1,5 @@
+Support and reflection checks 5808
+Coupled bond checks 978
+Reversed-origin comparisons 128392
+Critical floor and tilt checks 1024
+Scaling exponents and parabolic slopes verified
